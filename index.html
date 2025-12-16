@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="lv">
+<head>
+<meta charset="UTF-8">
+<title>Ziemassvētku apsveikums</title>
+
+<style>
+    body {
+        margin: 0;
+        height: 100vh;
+        background: linear-gradient(to bottom, #0b3d1b, #145a32);
+        overflow: hidden;
+        font-family: 'Segoe UI', sans-serif;
+        color: #eaffea;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        text-align: center;
+    }
+
+    .card {
+        background: rgba(0, 0, 0, 0.35);
+        padding: 40px 60px;
+        border-radius: 20px;
+        border: 3px solid #b11226;
+        box-shadow: 0 0 35px rgba(177, 18, 38, 0.4);
+        z-index: 2;
+    }
+
+    h1 {
+        font-size: 3em;
+        margin-bottom: 15px;
+        color: #ffb3b3;
+        text-shadow: 0 0 8px rgba(177, 18, 38, 0.7);
+    }
+
+    p {
+        font-size: 1.4em;
+    }
+
+    /* Snowflakes */
+    .snowflake {
+        position: fixed;
+        top: -10px;
+        font-size: 1em;
+        user-select: none;
+        pointer-events: none;
+        animation-name: fall;
+        animation-timing-function: linear;
+        z-index: 1;
+        opacity: 0.9;
+    }
+
+    .snowflake.white {
+        color: #eaffea;
+    }
+
+    .snowflake.red {
+        color: #ffb3b3;
+    }
+
+    @keyframes fall {
+        0% {
+            transform: translateY(-10px);
+        }
+        100% {
+            transform: translateY(110vh);
+        }
+    }
+</style>
+</head>
+
+<body>
+
+<!-- Snowflakes -->
+<span class="snowflake white" style="left:5%; animation-duration:12s;">❄</span>
+<span class="snowflake red" style="left:15%; animation-duration:16s;">❅</span>
+<span class="snowflake white" style="left:25%; animation-duration:13s;">❆</span>
+<span class="snowflake white" style="left:35%; animation-duration:18s;">❄</span>
+<span class="snowflake red" style="left:45%; animation-duration:14s;">❅</span>
+<span class="snowflake white" style="left:55%; animation-duration:17s;">❆</span>
+<span class="snowflake white" style="left:65%; animation-duration:15s;">❄</span>
+<span class="snowflake red" style="left:75%; animation-duration:19s;">❅</span>
+<span class="snowflake white" style="left:85%; animation-duration:14s;">❆</span>
+<span class="snowflake red" style="left:95%; animation-duration:16s;">❄</span>
+
+<!-- Greeting card -->
+<div class="card">
+    <h1>Priecīgus Ziemassvētkus! 🎄</h1>
+    <p>
+        Lai šis laiks piepilda sirdi ar mieru,<br>
+        mājas – ar siltumu,<br>
+        bet Jaunais gads atnes cerību un prieku.
+    </p>
+</div>
+
+</body>
+</html>
+
+
+
+
